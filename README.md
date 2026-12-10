@@ -6,7 +6,7 @@
 
 A beginner-proof donut recipe with exact amounts, times and temperatures.
 
-`main.py` (Python 3) writes the recipe to `/output/entry.txt` (845/1000 chars).
+`main.py` writes the recipe to `/output/entry.txt` (845/1000 chars).
 
 ## Run it
 
