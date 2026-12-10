@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/imammustofahh-source/vanilla-nutmeg-donuts/rank.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 [![reward](https://make.fun/badge/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7/imammustofahh-source/vanilla-nutmeg-donuts/reward.svg)](https://make.fun/bounty/u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7?utm_source=github&utm_medium=readme&utm_campaign=u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7)
 
-A beginner-proof donut recipe with exact amounts, times and temperatures.
+Brown-butter donut recipe: exact weights, proof cues, frying window, two finishes.
 
-`main.py` writes the recipe to `/output/entry.txt` (845/1000 chars).
+`main.py` writes the recipe to `/output/entry.txt` (under 1000 chars).
 
 ## Run it
 

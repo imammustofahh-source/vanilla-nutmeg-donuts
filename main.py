@@ -1,20 +1,20 @@
-"""Write the donut recipe to entry.txt.
+"""Emit the donut entry.
 
-Craft note: exact weights, two proof cues a beginner can see, a frying
-temperature with a time window, and a warm-dip glaze that sets glossy.
+Design: weights first, visible proof cues, one frying window, and a
+glaze mixed while the crumb is still warm enough to set it glossy.
 """
 import os
 from pathlib import Path
 
-ENTRY = """Vanilla-Nutmeg Brioche Donuts (12)
-Dough: 500g bread flour, 60g sugar, 7g instant yeast, 8g fine salt, 1 tsp nutmeg, 240ml warm milk (38C), 2 eggs, 1 tsp vanilla, 70g soft butter.
-1. Whisk dry ingredients; add milk, eggs and vanilla; knead 6 minutes. Add butter in 3 additions; knead 6 more minutes until smooth and stretchy.
-2. Cover; rise 60-75 minutes, until doubled. Roll on floured paper to 1.5cm thick; cut twelve 8cm rounds and 3cm holes. Cover; proof 30-40 minutes, until puffy and a fingertip dent springs back slowly.
-3. Heat 1 litre neutral oil to 175C. Fry 3 at a time, 45-60 seconds per side, until deep golden. Drain 2 minutes on a rack.
-Glaze: whisk 250g icing sugar, 60ml warm milk, 1 tsp vanilla and a pinch of salt until pourable. Dip warm donuts once, let excess drip 10 seconds, rest 15 minutes until set. Eat within 4 hours."""
-assert len(ENTRY) <= 1000
+RECIPE = """Brown-Butter Vanilla Donuts with Nutmeg Sugar (12)
+You need: 480g strong flour, 55g caster sugar, 7g instant yeast, 8g salt, 230ml milk at 38C, 2 eggs, 2 tsp vanilla, 75g brown butter, cooled.
+Method:
+1. Stir flour, sugar, yeast and salt. Pour in milk, eggs and vanilla; knead 5 minutes. Work in the brown butter a spoonful at a time; knead 5 more minutes to a smooth, elastic dough.
+2. Rise, covered, 60-75 minutes until doubled. Roll to 1.5cm, cut twelve 8cm rings, proof 30-40 minutes until a fingertip dent springs back halfway.
+3. Fry in 175C oil, 3 at a time, 50 seconds a side, to deep gold. Drain on a rack 2 minutes.
+Finish: toss warm rings in 100g sugar mixed with 1 tsp nutmeg, or dip in 200g icing sugar loosened with 45ml warm milk and 1 tsp vanilla. Rest 10 minutes. Best within 4 hours."""
+assert len(RECIPE) <= 1000
 
-out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
-out.mkdir(parents=True, exist_ok=True)
-(out / "entry.txt").write_text(ENTRY, encoding="utf-8")
-# Revision: fingertip proof cue kept for bakers without a thermometer.
+target = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+target.mkdir(parents=True, exist_ok=True)
+(target / "entry.txt").write_text(RECIPE, encoding="utf-8")
